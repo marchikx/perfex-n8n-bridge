@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/marchikx/perfex-n8n-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/marchikx/perfex-n8n-bridge/actions/workflows/ci.yml)
 
+**Version 2.1.0**
+
 **For agencies** that run [Perfex CRM](https://www.perfexcrm.com/) as source of truth and [n8n](https://n8n.io/) for automations.  
 **Pain:** n8n down → events vanish. This module signs webhooks, queues retries, and ships an n8n blueprint with HMAC verify.
 
