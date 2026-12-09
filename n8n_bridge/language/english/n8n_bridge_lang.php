@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Bridge Language File (English) - Platinum Release v2.0
+ * N8N Bridge Language File (English) - v2.0
  *
  * Complete language strings for N8N Bridge module.
  * All strings use _l() for proper localization support.

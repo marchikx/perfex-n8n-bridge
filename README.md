@@ -14,6 +14,4 @@ Not an n8n community node that pulls Perfex API — this installs **inside Perfe
 make verify
 ```
 
-Hire / paid test: https://github.com/marchikx/marchikx/issues/new?template=hire.md
-
 MIT (module source). Packaged distribution on Gumroad.

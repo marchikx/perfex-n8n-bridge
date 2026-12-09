@@ -12,10 +12,10 @@ Professional bi-directional automation suite connecting Perfex CRM to N8N workfl
 - **Real-time Webhooks** - Instant notifications when CRM events occur
 - **Bi-directional Sync** - Send data to N8N AND receive updates back
 - **HMAC-SHA256 Security** - signed outbound webhooks, verified in the bundled n8n node
-- **Resilient Queue System** - Guaranteed delivery with exponential backoff
+- **Resilient Queue System** - At-least-once delivery with exponential backoff
 - **Magic Button** - One-click manual triggers on Lead/Invoice detail pages
 
-### Platinum Features (v2.0)
+### Features (v2.0)
 - **Visual Analytics Dashboard** - Chart.js powered statistics
 - **Event-Based Advanced Routing** - Different webhook URLs per event type
 - **System Health Monitoring** - Real-time health checks
@@ -203,7 +203,7 @@ be rejected for the run to pass.
 The stand covers the signature node. It does not cover the other thirteen nodes, the
 PHP sender, or an import into a live n8n instance.
 
-### v2.0.0 - Platinum Release
+### v2.0.0
 - Added Visual Analytics Dashboard with Chart.js
 - Added Event-Based Advanced Routing
 - Added System Health monitoring

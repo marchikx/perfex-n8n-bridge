@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Sender Library - Platinum Release v2.0
+ * N8N Sender Library - v2.0
  *
  * Complete implementation with ALL features:
  * - v1.0: Basic webhook sending with cURL
@@ -103,7 +103,7 @@ class N8n_sender
     }
 
     // =========================================================================
-    // v2.0 PLATINUM: Event-Based Advanced Routing
+    // v2.0: Event-Based Advanced Routing
     // =========================================================================
 
     /**
