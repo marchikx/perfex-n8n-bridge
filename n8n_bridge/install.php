@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Bridge Module Installation - Platinum Release v2.0
+ * N8N Bridge Module Installation - v2.0
  *
  * Complete installation with ALL features:
  * - v1.0: Basic logs table and options
@@ -174,7 +174,7 @@ function n8n_bridge_install(): bool
                     add_option($trigger_key, '0'); // Disabled by default
                 }
 
-                // Event-specific override URL (v2.0 Platinum - Advanced Routing)
+                // Event-specific override URL (v2.0, advanced routing)
                 $url_key = $trigger_key . '_url';
                 if (get_option($url_key) === false) {
                     add_option($url_key, '');
@@ -192,7 +192,7 @@ function n8n_bridge_install(): bool
     // =========================================================================
     try {
         if (function_exists('log_activity')) {
-            log_activity('N8N Bridge module installed [Version: 2.0.0 Platinum Release]');
+            log_activity('N8N Bridge module installed [Version: 2.0.0]');
         }
     } catch (Throwable $e) {
         // Silent failure for activity logging
@@ -315,7 +315,7 @@ function n8n_bridge_upgrade(string $from_version, string $to_version): bool
         }
 
         // ---------------------------------------------------------------------
-        // Upgrade to v2.0.0 (Platinum - Dashboard + Routing)
+        // Upgrade to v2.0.0 (dashboard + routing)
         // ---------------------------------------------------------------------
         if (version_compare($from_version, '2.0.0', '<') && version_compare($to_version, '2.0.0', '>=')) {
             
@@ -344,7 +344,7 @@ function n8n_bridge_upgrade(string $from_version, string $to_version): bool
                 }
             }
 
-            log_message('info', 'N8N Bridge: Upgraded to v2.0.0 - Platinum features enabled');
+            log_message('info', 'N8N Bridge: Upgraded to v2.0.0 - dashboard and routing enabled');
         }
 
         log_message('info', "N8N Bridge: Upgrade completed from {$from_version} to {$to_version}");

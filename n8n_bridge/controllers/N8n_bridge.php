@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Bridge Controller - Platinum Release v2.0
+ * N8N Bridge Controller - v2.0
  *
  * Complete controller with ALL features:
  * - v1.0: Basic settings, test connection, logging
@@ -74,7 +74,7 @@ class N8n_bridge extends AdminController
     }
 
     // =========================================================================
-    // v2.0 PLATINUM: Dashboard Analytics
+    // v2.0: Dashboard Analytics
     // =========================================================================
 
     /**
@@ -236,7 +236,7 @@ class N8n_bridge extends AdminController
     }
 
     // =========================================================================
-    // v2.0 PLATINUM: System Health & Auto-Fix
+    // v2.0: System Health & Auto-Fix
     // =========================================================================
 
     /**

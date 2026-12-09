@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Bridge Settings View - Platinum Release v2.0
+ * N8N Bridge Settings View - v2.0
  *
  * Professional UI with:
  * - Visual Analytics Dashboard (Chart.js) - DEFAULT TAB

@@ -1,6 +1,6 @@
 <?php
 /**
- * N8N Bridge Queue View - Platinum Release v2.0
+ * N8N Bridge Queue View - v2.0
  *
  * Queue management page with:
  * - Server-side DataTable processing

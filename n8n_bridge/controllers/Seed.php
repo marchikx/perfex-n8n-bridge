@@ -17,7 +17,7 @@ class Seed extends AdminController
         $this->db->query("TRUNCATE TABLE " . db_prefix() . "n8n_logs");
 
         echo '<div style="font-family:sans-serif; padding:40px; text-align:center;">';
-        echo '<h1 style="color:#28b8da;">Generating Platinum Data...</h1>';
+        echo '<h1 style="color:#28b8da;">Generating seed data...</h1>';
 
         // 3. Налаштування для генерації
         $events = ['invoice_created', 'lead_created', 'task_updated', 'ticket_created', 'invoice_updated', 'lead_status_changed'];
